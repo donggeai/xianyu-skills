@@ -1,0 +1,6 @@
+HOME_URL = "https://www.goofish.com/"
+PUBLISH_URL = "https://www.goofish.com/publish"
+SEARCH_URL = "https://www.goofish.com/search?q={keyword}"
+ITEM_URL = "https://www.goofish.com/item?id={item_id}"
+PERSONAL_URL = "https://www.goofish.com/personal"
+MESSAGES_URL = "https://www.goofish.com/im"

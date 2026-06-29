@@ -1,0 +1,1 @@
+"""Xianyu automation package."""

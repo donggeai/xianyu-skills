@@ -1,0 +1,19 @@
+[project]
+name = "xianyu-skills"
+version = "0.1.0"
+description = "闲鱼自动化 Skills，基于自带 Xianyu Bridge 扩展和 Python CLI"
+readme = "SKILL.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.28.0",
+    "websockets>=12.0",
+]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "UP", "B", "SIM", "RUF"]
+ignore = ["E402", "RUF001", "RUF002", "RUF003"]
